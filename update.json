@@ -1,11 +1,12 @@
 {
-  "version": 26,
-  "name": "5.6",
-  "file": "sorbet-icons-5.6.apk",
-  "size": 16141145,
-  "sha256": "1e7de45c1c0b731219dc03f3d4a75db982bc757c54d4b60912f5ee4117e49aba",
+  "version": 27,
+  "name": "5.7",
+  "file": "sorbet-icons-5.7.apk",
+  "size": 16144155,
+  "sha256": "6aaedb2314ca27a8e0c5dc6f7dcf57bd37b9b30647459e4049599375f74cb122",
   "notes": [
-    "Redrawn: hollandsnieuwe, Liseberg, MijnDELTA, Prime Video, Rabobank and RAR",
-    "YouTube has a smaller triangle"
+    "See all your notes under Requests, and remove them one by one or all at once",
+    "Notes are cleared after you send, copy or save a request, and after an update. You can put them back for a day",
+    "New Changelog page"
   ]
 }
