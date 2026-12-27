@@ -1,0 +1,11 @@
+{
+  "version": 24,
+  "name": "5.4",
+  "file": "sorbet-icons-5.4.apk",
+  "size": 16140999,
+  "sha256": "c2988e0e38383055a12aeba614aff314cb2bd2b57c6f14b4a5a07327f0296976",
+  "notes": [
+    "Sorbet Icons can now update itself",
+    "The Update icons button is gone from the main screens"
+  ]
+}
