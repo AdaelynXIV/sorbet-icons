@@ -1,11 +1,11 @@
 {
-  "version": 25,
-  "name": "5.5",
-  "file": "sorbet-icons-5.5.apk",
-  "size": 16141273,
-  "sha256": "ab2487c4afb46315bd085fbd8a28a993105940e819f043060149a59ce616d8f1",
+  "version": 26,
+  "name": "5.6",
+  "file": "sorbet-icons-5.6.apk",
+  "size": 16141145,
+  "sha256": "1e7de45c1c0b731219dc03f3d4a75db982bc757c54d4b60912f5ee4117e49aba",
   "notes": [
-    "Angry Birds 2 has its own hand-drawn icon",
-    "Discord's eyes are slightly bigger"
+    "Redrawn: hollandsnieuwe, Liseberg, MijnDELTA, Prime Video, Rabobank and RAR",
+    "YouTube has a smaller triangle"
   ]
 }
