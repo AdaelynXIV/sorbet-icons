@@ -1,11 +1,11 @@
 {
-  "version": 24,
-  "name": "5.4",
-  "file": "sorbet-icons-5.4.apk",
-  "size": 16140999,
-  "sha256": "c2988e0e38383055a12aeba614aff314cb2bd2b57c6f14b4a5a07327f0296976",
+  "version": 25,
+  "name": "5.5",
+  "file": "sorbet-icons-5.5.apk",
+  "size": 16141273,
+  "sha256": "ab2487c4afb46315bd085fbd8a28a993105940e819f043060149a59ce616d8f1",
   "notes": [
-    "Sorbet Icons can now update itself",
-    "The Update icons button is gone from the main screens"
+    "Angry Birds 2 has its own hand-drawn icon",
+    "Discord's eyes are slightly bigger"
   ]
 }
