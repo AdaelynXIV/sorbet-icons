@@ -1,10 +1,10 @@
 {
-  "version": 42,
-  "name": "5.22",
-  "file": "sorbet-icons-5.22.apk",
-  "size": 16346016,
-  "sha256": "d4df9bc1c917e3d2c55e63efc5ee5d310a96465b49f670d32fe52d6551db8cec",
+  "version": 43,
+  "name": "5.23",
+  "file": "sorbet-icons-5.23.apk",
+  "size": 16345264,
+  "sha256": "fda8012f7e63e6a3004bdcfefad51604eb7ce15aa82b0b4ad88b0beafad29337",
   "notes": [
-    "Updated the Disney+ and Zekur icons"
+    "Updated the VGZ icon"
   ]
 }
