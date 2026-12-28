@@ -1,13 +1,10 @@
 {
-  "version": 37,
-  "name": "5.17",
-  "file": "sorbet-icons-5.17.apk",
-  "size": 16276705,
-  "sha256": "ec832178b973ee9bea1818e4b5f24b3f26922a2accd01230ed04fc5d19285228",
+  "version": 38,
+  "name": "5.18",
+  "file": "sorbet-icons-5.18.apk",
+  "size": 16277885,
+  "sha256": "a839c8a674f9b7053b0ad40a6ea8082e8a200f338ac5d3e0448d2b12f7054119",
   "notes": [
-    "Updated the Facebook, WeChat, Snapchat, Kwai, Weibo, QQ, Threads, Quora, Viber, LINE and imo icons",
-    "Updated the Amazon Shopping, OneDrive, Word, Excel, Copilot, Duolingo, Truecaller, UC Browser, PhonePe, SHEIN, Temu, Picsart, Flipkart, Zoom, Dropbox, Canva and Mercado Libre icons",
-    "Added an MX Player icon",
-    "Added support for Douyin"
+    "Added tabs: My apps, Other apps and Automatic"
   ]
 }
