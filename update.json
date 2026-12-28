@@ -1,12 +1,12 @@
 {
-  "version": 27,
-  "name": "5.7",
-  "file": "sorbet-icons-5.7.apk",
-  "size": 16144155,
-  "sha256": "6aaedb2314ca27a8e0c5dc6f7dcf57bd37b9b30647459e4049599375f74cb122",
+  "version": 28,
+  "name": "5.8",
+  "file": "sorbet-icons-5.8.apk",
+  "size": 16145387,
+  "sha256": "51cf1ab92ee20ce44e8372a4fcbb109cc8979009567f459c1da23e154b23232a",
   "notes": [
-    "See all your notes under Requests, and remove them one by one or all at once",
-    "Notes are cleared after you send, copy or save a request, and after an update. You can put them back for a day",
-    "New Changelog page"
+    "Redrawn to look more like the real apps: Game Assistant, QR Scanner, Steam Link and Teletekst",
+    "Steam is now navy blue",
+    "MedGemak has a softer pink"
   ]
 }
