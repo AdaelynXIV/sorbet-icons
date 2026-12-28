@@ -1,10 +1,13 @@
 {
-  "version": 32,
-  "name": "5.12",
-  "file": "sorbet-icons-5.12.apk",
-  "size": 16143991,
-  "sha256": "2e4eb57c8443baadd7ff5a0e91d86c14da94f77e3c26813689517186b6fd0cef",
+  "version": 33,
+  "name": "5.13",
+  "file": "sorbet-icons-5.13.apk",
+  "size": 16154615,
+  "sha256": "bd752605130202a1085bffec88089234dbabba4b38c39488244a7b0a8486f432",
   "notes": [
-    "Notes on icons are only added to your requests when you tap Add to requests. Leaving with an unsaved note asks first"
+    "New icon: VGZ",
+    "Redrawn to look more like the real apps: FedEx, QR Scanner and Sound Connect",
+    "The code on QR Scanner really works. Try scanning a big picture of it",
+    "Eventim NL has a small Dutch flag"
   ]
 }
