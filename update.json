@@ -1,11 +1,10 @@
 {
-  "version": 44,
-  "name": "5.24",
-  "file": "sorbet-icons-5.24.apk",
-  "size": 16364440,
-  "sha256": "01a0d414c15f497ad1ae6afd410a98b365122f2aaed04d3ff1df280649380b0e",
+  "version": 45,
+  "name": "5.25",
+  "file": "sorbet-icons-5.25.apk",
+  "size": 16364464,
+  "sha256": "c829380c4b052df469a33bdafe8783846d47946341814950da82653b2cb5c9b4",
   "notes": [
-    "Updated the Teletekst and TwitchCon icons",
-    "Soft gradient: black backgrounds are now the same as in Sorbet"
+    "Updated the TwitchCon icon"
   ]
 }
