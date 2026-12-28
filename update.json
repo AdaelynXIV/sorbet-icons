@@ -1,10 +1,10 @@
 {
-  "version": 38,
-  "name": "5.18",
-  "file": "sorbet-icons-5.18.apk",
-  "size": 16277885,
-  "sha256": "a839c8a674f9b7053b0ad40a6ea8082e8a200f338ac5d3e0448d2b12f7054119",
+  "version": 39,
+  "name": "5.19",
+  "file": "sorbet-icons-5.19.apk",
+  "size": 16278021,
+  "sha256": "2981779d3e82032c4a3d714e0085118fc3eb90b1d8dcdff312dbc4f5587944d6",
   "notes": [
-    "Added tabs: My apps, Other apps and Automatic"
+    "New versions show up faster"
   ]
 }
