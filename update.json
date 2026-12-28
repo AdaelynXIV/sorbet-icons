@@ -1,10 +1,10 @@
 {
-  "version": 31,
-  "name": "5.11",
-  "file": "sorbet-icons-5.11.apk",
-  "size": 16143075,
-  "sha256": "dc57c457603a4b3d37c67ebaa21d9d0007a23dd90ea6a89bbff49872836a335b",
+  "version": 32,
+  "name": "5.12",
+  "file": "sorbet-icons-5.12.apk",
+  "size": 16143991,
+  "sha256": "2e4eb57c8443baadd7ff5a0e91d86c14da94f77e3c26813689517186b6fd0cef",
   "notes": [
-    "Searching under My apps only finds apps you have. The other tabs also search only what they show"
+    "Notes on icons are only added to your requests when you tap Add to requests. Leaving with an unsaved note asks first"
   ]
 }
