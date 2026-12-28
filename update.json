@@ -1,10 +1,11 @@
 {
-  "version": 43,
-  "name": "5.23",
-  "file": "sorbet-icons-5.23.apk",
-  "size": 16345264,
-  "sha256": "fda8012f7e63e6a3004bdcfefad51604eb7ce15aa82b0b4ad88b0beafad29337",
+  "version": 44,
+  "name": "5.24",
+  "file": "sorbet-icons-5.24.apk",
+  "size": 16364440,
+  "sha256": "01a0d414c15f497ad1ae6afd410a98b365122f2aaed04d3ff1df280649380b0e",
   "notes": [
-    "Updated the VGZ icon"
+    "Updated the Teletekst and TwitchCon icons",
+    "Soft gradient: black backgrounds are now the same as in Sorbet"
   ]
 }
