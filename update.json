@@ -1,11 +1,11 @@
 {
-  "version": 35,
-  "name": "5.15",
-  "file": "sorbet-icons-5.15.apk",
-  "size": 16169795,
-  "sha256": "df51ee0809a0b2bb2ed4aaf893c784c9d879036e5f4ba545840ac66f651c85ec",
+  "version": 36,
+  "name": "5.16",
+  "file": "sorbet-icons-5.16.apk",
+  "size": 16169555,
+  "sha256": "c7521204e17c1cbbc3bfd2104efc19a0d0d88325b44ed16cc398a0bd3c859e4f",
   "notes": [
-    "The Google icons, such as Chrome, Gmail and Maps, are on the same dark blue as the black apps",
-    "RAR moved to that dark blue too"
+    "Updated the Stash icon",
+    "Shortened the changelogs"
   ]
 }
