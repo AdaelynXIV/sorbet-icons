@@ -1,11 +1,12 @@
 {
-  "version": 40,
-  "name": "5.20",
-  "file": "sorbet-icons-5.20.apk",
-  "size": 16372136,
-  "sha256": "f57a858be33a1181e6e21c6c50b42755ac4363f4cd7a45de6f58b5a66d5fa52d",
+  "version": 41,
+  "name": "5.21",
+  "file": "sorbet-icons-5.21.apk",
+  "size": 16348524,
+  "sha256": "36f6563d23e662870cacc6c4473ba79e9cca937f30d9032eda6d05911a14f689",
   "notes": [
-    "Added soft gradients, under Style",
-    "The Calendar icon shows today's date, if your launcher supports it"
+    "Two themes: Sorbet and Soft gradient. Soft gradient is a separate version called Sorbet Gradient, which replaces My Sorbet",
+    "Removed all other adjustments, including icons you made yourself",
+    "Updated the Sorbet icon"
   ]
 }
