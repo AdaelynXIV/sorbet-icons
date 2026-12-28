@@ -1,15 +1,10 @@
 {
-  "version": 29,
-  "name": "5.9",
-  "file": "sorbet-icons-5.9.apk",
-  "size": 16140915,
-  "sha256": "d41062945d242035c6227b6397a39595b5b1a13d20c6ff377c2edf1112bbb439",
+  "version": 30,
+  "name": "5.10",
+  "file": "sorbet-icons-5.10.apk",
+  "size": 16142815,
+  "sha256": "13d519bb00f5f8a7a9e64d7184776b75b779058cb1115affc4587db1ba65cbd2",
   "notes": [
-    "Teletekst fills the whole icon, in softer colours",
-    "My DHL has the new split D logo",
-    "Epic Games has bigger letters",
-    "Steam Link has the same navy blue as Steam",
-    "NOS has the same dark blue as Teletekst",
-    "Discord is closer to its own blue-purple"
+    "Amazon's own arrow on Amazon Shopping, Prime Video, Amazon AppStore, Amazon Photos, Amazon Seller and Fire TV"
   ]
 }
