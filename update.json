@@ -1,10 +1,11 @@
 {
-  "version": 39,
-  "name": "5.19",
-  "file": "sorbet-icons-5.19.apk",
-  "size": 16278021,
-  "sha256": "2981779d3e82032c4a3d714e0085118fc3eb90b1d8dcdff312dbc4f5587944d6",
+  "version": 40,
+  "name": "5.20",
+  "file": "sorbet-icons-5.20.apk",
+  "size": 16372136,
+  "sha256": "f57a858be33a1181e6e21c6c50b42755ac4363f4cd7a45de6f58b5a66d5fa52d",
   "notes": [
-    "New versions show up faster"
+    "Added soft gradients, under Style",
+    "The Calendar icon shows today's date, if your launcher supports it"
   ]
 }
