@@ -1,10 +1,10 @@
 {
-  "version": 30,
-  "name": "5.10",
-  "file": "sorbet-icons-5.10.apk",
-  "size": 16142815,
-  "sha256": "13d519bb00f5f8a7a9e64d7184776b75b779058cb1115affc4587db1ba65cbd2",
+  "version": 31,
+  "name": "5.11",
+  "file": "sorbet-icons-5.11.apk",
+  "size": 16143075,
+  "sha256": "dc57c457603a4b3d37c67ebaa21d9d0007a23dd90ea6a89bbff49872836a335b",
   "notes": [
-    "Amazon's own arrow on Amazon Shopping, Prime Video, Amazon AppStore, Amazon Photos, Amazon Seller and Fire TV"
+    "Searching under My apps only finds apps you have. The other tabs also search only what they show"
   ]
 }
