@@ -1,12 +1,15 @@
 {
-  "version": 28,
-  "name": "5.8",
-  "file": "sorbet-icons-5.8.apk",
-  "size": 16145387,
-  "sha256": "51cf1ab92ee20ce44e8372a4fcbb109cc8979009567f459c1da23e154b23232a",
+  "version": 29,
+  "name": "5.9",
+  "file": "sorbet-icons-5.9.apk",
+  "size": 16140915,
+  "sha256": "d41062945d242035c6227b6397a39595b5b1a13d20c6ff377c2edf1112bbb439",
   "notes": [
-    "Redrawn to look more like the real apps: Game Assistant, QR Scanner, Steam Link and Teletekst",
-    "Steam is now navy blue",
-    "MedGemak has a softer pink"
+    "Teletekst fills the whole icon, in softer colours",
+    "My DHL has the new split D logo",
+    "Epic Games has bigger letters",
+    "Steam Link has the same navy blue as Steam",
+    "NOS has the same dark blue as Teletekst",
+    "Discord is closer to its own blue-purple"
   ]
 }
