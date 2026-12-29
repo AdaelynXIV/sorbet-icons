@@ -1,11 +1,10 @@
 {
-  "version": 48,
-  "name": "5.28",
-  "file": "sorbet-icons-5.28.apk",
-  "size": 16395717,
-  "sha256": "2d5ad633f8d346ce26967cdc19ffa74a45f41d89af5f703ff97b5c517a59a7a3",
+  "version": 49,
+  "name": "5.29",
+  "file": "sorbet-icons-5.29.apk",
+  "size": 16404352,
+  "sha256": "a6e77d018388d8a7419795daa2e203470942e4916aee1ae1b751c554adf42e16",
   "notes": [
-    "Added Västtrafik and TikTok Lite",
-    "Updated the Tikkie icon"
+    "Added Kaja"
   ]
 }
