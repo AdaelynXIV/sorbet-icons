@@ -1,10 +1,11 @@
 {
-  "version": 47,
-  "name": "5.27",
-  "file": "sorbet-icons-5.27.apk",
-  "size": 16363956,
-  "sha256": "4a8dc4d7ba58aa34e387c611329492e618d8e185b52d2a1774c0ca919f9b429e",
+  "version": 48,
+  "name": "5.28",
+  "file": "sorbet-icons-5.28.apk",
+  "size": 16395717,
+  "sha256": "2d5ad633f8d346ce26967cdc19ffa74a45f41d89af5f703ff97b5c517a59a7a3",
   "notes": [
-    "Updated the ULTIMEA icon"
+    "Added Västtrafik and TikTok Lite",
+    "Updated the Tikkie icon"
   ]
 }
