@@ -1,10 +1,10 @@
 {
-  "version": 45,
-  "name": "5.25",
-  "file": "sorbet-icons-5.25.apk",
-  "size": 16364464,
-  "sha256": "c829380c4b052df469a33bdafe8783846d47946341814950da82653b2cb5c9b4",
+  "version": 46,
+  "name": "5.26",
+  "file": "sorbet-icons-5.26.apk",
+  "size": 16365356,
+  "sha256": "6a6f5785b53270be8fff89e1b53a59ee3ecb2e07085a67685eabf73fa673c5c7",
   "notes": [
-    "Updated the TwitchCon icon"
+    "Updated the Maps, McDonald's and Shazam icons"
   ]
 }
